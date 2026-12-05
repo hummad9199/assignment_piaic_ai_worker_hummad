@@ -1,0 +1,22 @@
+# Secrets: never upload these
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+secrets*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependencies and builds (if added later)
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+dist/
+build/

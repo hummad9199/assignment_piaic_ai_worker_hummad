@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Worker Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="logo">🤖</div>
+      <div>
+        <h1>AI Worker Bot</h1>
+        <p class="sub">A starter assistant built for the PIAIC AI Worker assignment</p>
+      </div>
+    </header>
+
+    <section id="chat" class="chat" aria-live="polite"></section>
+
+    <div class="chips">
+      <button data-say="help">help</button>
+      <button data-say="add task Finish my assignment">add task</button>
+      <button data-say="show tasks">show tasks</button>
+      <button data-say="calc 12 * (4 + 3)">calculator</button>
+      <button data-say="time">time</button>
+      <button data-say="joke">joke</button>
+    </div>
+
+    <form id="form" class="composer">
+      <input id="input" type="text" placeholder="Type a message, e.g. help" autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+
+    <footer class="foot">Made by hummad9199 · Runs fully in your browser, no API key needed</footer>
+  </main>
+
+  <script src="bot.js"></script>
+</body>
+</html>
