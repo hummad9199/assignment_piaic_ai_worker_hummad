@@ -23,6 +23,7 @@ A simple AI worker assistant that runs in the browser. Built for the PIAIC AI Wo
 - `index.html`: the page layout
 - `style.css`: the look (supports light and dark mode)
 - `bot.js`: the bot's brain. Each skill is a small rule in the `SKILLS` list.
+- `AI_Worker_Bot_Report.docx`: a one-page Word report about the project
 
 ## Run it on your computer
 
