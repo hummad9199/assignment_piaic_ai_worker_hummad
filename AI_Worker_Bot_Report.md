@@ -54,3 +54,5 @@ A `.gitignore` file keeps secret files such as `.env` and key files out of the r
 ## A few extra words
 
 The first computer bug was a real moth found stuck inside a machine in 1947. Today, a small bot like this one can be built and shared with the whole world in a single afternoon.
+
+Pakistan hai fauj ka
